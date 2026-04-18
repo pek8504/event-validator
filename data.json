@@ -1,0 +1,7 @@
+[
+  {"action": "login", "user": "A"},
+  {"action": "like", "user": "B"},
+  {"action": "comment", "user": "C"},
+  {"action": "logout", "user": "A"},
+  {"action": "share", "user": "D"}
+]
